@@ -1,5 +1,5 @@
 {
-  "index": 220,
+  "index": 221,
   "last_run_date": "2026-12-30",
   "daily_slots": {
     "2026-10-18": [
@@ -368,16 +368,11 @@
     ],
     "2026-12-30": [
       "morning",
-      "afternoon"
+      "afternoon",
+      "evening"
     ]
   },
   "history": [
-    {
-      "date": "2026-11-27",
-      "slot": "afternoon",
-      "title": "बालकाण्ड · दोहा 16 · chaupai",
-      "video_id": "_BEovP6ExtY"
-    },
     {
       "date": "2026-11-27",
       "slot": "evening",
@@ -971,6 +966,12 @@
       "slot": "afternoon",
       "title": "बालकाण्ड · दोहा 33 · chaupai",
       "video_id": "vYlIUnrNM8E"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "evening",
+      "title": "बालकाण्ड · दोहा 33 · chaupai",
+      "video_id": "iMi9qXtKCNk"
     }
   ]
 }
