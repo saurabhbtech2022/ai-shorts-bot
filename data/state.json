@@ -1,6 +1,6 @@
 {
-  "index": 218,
-  "last_run_date": "2026-12-29",
+  "index": 219,
+  "last_run_date": "2026-12-30",
   "daily_slots": {
     "2026-10-18": [
       "morning",
@@ -365,15 +365,12 @@
       "morning",
       "afternoon",
       "evening"
+    ],
+    "2026-12-30": [
+      "morning"
     ]
   },
   "history": [
-    {
-      "date": "2026-11-26",
-      "slot": "evening",
-      "title": "बालकाण्ड · दोहा 15 · doha",
-      "video_id": "4sxpN-wUbQg"
-    },
     {
       "date": "2026-11-27",
       "slot": "morning",
@@ -967,6 +964,12 @@
       "slot": "evening",
       "title": "बालकाण्ड · दोहा 32 · doha",
       "video_id": "aGivhUTEbng"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "morning",
+      "title": "बालकाण्ड · दोहा 32 · doha",
+      "video_id": "jm1iuRYOdsg"
     }
   ]
 }
